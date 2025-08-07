@@ -1,0 +1,35 @@
+schema_version = "1.0.0"
+id = "koda_vr_exporter"
+version = "1.0.0"
+name = "KODA VR Exporter"
+tagline = "Production-grade VR export toolkit for multiple platforms"
+maintainer = "KODA Technologies <dev@kodatech.com>"
+type = "add-on"
+website = "https://github.com/kodatech/blender-vr-extension"
+tags = ["Import-Export", "3D View", "VR", "OpenXR", "Real-time", "Development"]
+blender_version_min = "4.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+# Permissions for VR export and OpenXR integration
+[permissions]
+network = "Required for real-time VR streaming and WebXR export functionality"
+files = "Export scene data, create optimized VR assets, and manage temporary files"
+
+# Multi-platform support for VR development  
+platforms = ["windows-x64", "macos-x64", "linux-x64", "macos-arm64"]
+
+# Build configuration
+[build]
+paths_exclude_pattern = [
+    "__pycache__/",
+    "*.pyc",
+    "*.pyo", 
+    ".git/",
+    ".gitignore",
+    "research/",
+    "docs/development/",
+    "started-work/",
+    "*.md",
+    ".DS_Store",
+    "Thumbs.db"
+]
